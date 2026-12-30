@@ -1,0 +1,1420 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>成都一诊英语完形填空解析 · 后院里的一碟蜂蜜</title>
+  <meta name="description" content="成都一诊英语完形填空第 41–55 题，含逐题引导、选项辨析、词汇复习和全文翻译。" />
+  <style>
+    :root {
+      --bg: #f4f6f7;
+      --paper: #ffffff;
+      --ink: #202b2b;
+      --muted: #5b6773;
+      --line: #dfe5ea;
+      --soft: #f3f6f8;
+      --green: #146452;
+      --green-soft: #e8f4ef;
+      --answer: #24745a;
+      --return: #9c4108;
+      --return-line: #e47a29;
+      --return-soft: #fff3e6;
+      --blue: var(--green);
+      --blue-soft: var(--green-soft);
+      --green-line: #b9dec8;
+      --red: #a23333;
+      --red-soft: #fcf1f1;
+      --red-line: #efc8c8;
+      --amber: #8a5a00;
+      --amber-soft: #fdf5e1;
+      --radius: 8px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: var(--offset, 86px); overflow-wrap: anywhere; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      font-size: 16px;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Sticky toolbar tuned for tablet touch and desktop scanning */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .nav-links {
+      width: 100%;
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 6px;
+    }
+    #show-all { justify-self: end; color: var(--answer); }
+    .nav-link, .tool-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 36px;
+      padding: 0 12px;
+      border-radius: 6px;
+      border: 1px solid var(--line);
+      background: var(--paper);
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 500;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .nav-link:hover, .tool-btn:hover {
+      border-color: var(--blue);
+      color: var(--blue);
+      background: var(--blue-soft);
+    }
+    .tool-group { display: none; }
+
+    /* Exam sections and optional grammar categories */
+    .section-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 3px;
+    }
+    .section-tab {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 36px;
+      padding: 0 10px;
+      border-radius: 6px;
+      border: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .section-tab:hover {
+      border-color: var(--blue);
+      color: var(--blue);
+      background: var(--blue-soft);
+    }
+    .section-tab.is-active {
+      border-color: var(--blue);
+      background: var(--blue);
+      color: #fff;
+    }
+    .exam-section.is-hidden { display: none; }
+    .section-lead {
+      margin: 0 0 14px;
+      padding: 10px 14px;
+      background: var(--soft);
+      border-left: 3px solid var(--blue);
+      border-radius: 0 6px 6px 0;
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+
+    /* Combined full-paper answer overview grid */
+    .paper-overview {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin: 12px 0 8px;
+    }
+    .overview-group {
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 12px 14px;
+      background: var(--soft);
+    }
+    .overview-title {
+      margin: 0 0 8px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .overview-title span {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    .overview-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .ans-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      min-height: 30px;
+      padding: 0 8px;
+      border-radius: 5px;
+      border: 1px solid var(--line);
+      background: var(--paper);
+      color: var(--ink);
+      font-size: 13px;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .ans-chip b { color: var(--blue); font-weight: 700; }
+    .ans-chip em { font-style: normal; color: var(--green); font-weight: 700; }
+    .ans-chip:hover { border-color: var(--blue); background: var(--blue-soft); }
+
+    .page {
+      max-width: 1000px;
+      margin: 16px auto 48px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 24px 32px 48px;
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+    .subtitle {
+      margin: 4px 0 16px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .difficulty {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 5px 24px;
+      margin-bottom: 16px;
+      color: var(--muted);
+      font-size: 14px;
+      break-inside: avoid;
+    }
+    .difficulty .rating { color: var(--ink); font-weight: 600; }
+    .difficulty .rating span { color: var(--amber); margin-inline: 5px; white-space: nowrap; }
+    .kind-counts { display: flex; flex-wrap: wrap; gap: 2px 16px; }
+    .kind-counts span { white-space: nowrap; }
+    .kind-counts b { color: var(--green); }
+    .difficulty p { flex-basis: 100%; margin: 0; }
+    h2 {
+      margin: 30px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 1.5px solid var(--ink);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    h3 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      padding: 12px 16px;
+      margin: 0 0 20px;
+      background: var(--soft);
+      border-left: 3px solid var(--blue);
+      border-radius: 0 6px 6px 0;
+      font-size: 14.5px;
+    }
+    .meta-strip strong { color: var(--blue); font-weight: 600; margin-right: 4px; }
+
+    /* Summary & check tables (bordered grid matching the original clean style) */
+    code {
+      font-family: inherit;
+      font-size: 0.94em;
+      font-weight: 600;
+      color: #0f172a;
+      background: #f1f5f9;
+      padding: 0 4px;
+      border-radius: 3px;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      margin: 10px 0 12px;
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+    }
+    .summary-table, .check-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14.5px;
+    }
+    .summary-table th, .summary-table td,
+    .check-table th, .check-table td {
+      border-right: 1px solid #e2e8f0;
+      border-bottom: 1px solid #e2e8f0;
+      padding: 9px 12px;
+      text-align: left;
+      vertical-align: middle;
+    }
+    .summary-table th:last-child, .summary-table td:last-child,
+    .check-table th:last-child, .check-table td:last-child { border-right: none; }
+    .summary-table tbody tr:last-child td,
+    .check-table tbody tr:last-child td { border-bottom: none; }
+    .summary-table th, .check-table th {
+      background: #f8fafc;
+      color: #475569;
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    /* Clean stacked option cards for reading comprehension (no cramped 5-col table) */
+    .rc-options {
+      list-style: none;
+      margin: 12px 0 0;
+      padding: 0;
+      border-top: 1px solid #e2e8f0;
+    }
+    .rc-opt {
+      padding: 11px 14px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .rc-opt.is-hit {
+      background: var(--green-soft);
+      border-left: 3px solid var(--green);
+      padding-left: 11px;
+    }
+    .rc-opt-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .rc-opt-label {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .rc-opt.is-no .rc-opt-label { color: #7f1d1d; }
+    .rc-opt.is-hit .rc-opt-label { color: var(--green); }
+    .rc-opt-reason {
+      margin: 0;
+      font-size: 14.5px;
+      color: #334155;
+      line-height: 1.65;
+    }
+    .rc-opt-checks {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 6px;
+    }
+    .summary-table td.q-cell a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 34px;
+      min-height: 30px;
+      padding: 0 8px;
+      border-radius: 5px;
+      background: var(--blue-soft);
+      color: var(--blue);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .summary-table td.ans-cell {
+      font-weight: 700;
+      color: var(--green);
+      white-space: nowrap;
+    }
+
+    .overview {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      border-block: 1px solid var(--line);
+    }
+    .cell {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      align-items: baseline;
+      padding: 12px 9px;
+      gap: 3px 9px;
+      text-decoration: none;
+      color: var(--muted);
+    }
+    .cell:nth-child(n+6) { border-top: 1px solid var(--line); }
+    .cell:hover, .cell:focus-visible { background: var(--green-soft); }
+    .cell b { font: 600 13px system-ui; }
+    .cell small { font-size: 12px; grid-column: 2; }
+    .cell .ans-cell, .ans { color: var(--answer); font: bold 18px Georgia, serif; }
+    .ans { margin-left: auto; }
+    .back { color: var(--muted); font-size: 13px; text-decoration: none; }
+    .back:hover { text-decoration: underline; }
+
+    /* Section divider for each question (no nested cards) */
+    .question-block {
+      padding: 26px 0;
+      border-bottom: 2px solid var(--line);
+    }
+    .question-block:last-of-type { border-bottom: none; }
+    .q-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      min-height: 46px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 12px;
+    }
+    .q-head h2 { margin: 0; border: 0; padding: 0; font-size: 20px; }
+    .question-block h3 { font-size: 15px; margin: 14px 0 5px; color: var(--green); }
+    .question-block p { margin: 6px 0; }
+    .small, .structure { font-size: 14px; }
+    .small { color: var(--muted); }
+    .q-num {
+      display: inline-block;
+      min-width: 30px;
+      padding: 1px 8px;
+      margin-right: 8px;
+      border-radius: 5px;
+      background: var(--blue-soft);
+      color: var(--blue);
+      font-size: 14px;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    /* English sentence & quoted evidence */
+    .sentence-box, .filled { font: 19px/1.65 Georgia, "Times New Roman", serif; }
+    .question-block .sentence-box, .sentence-box {
+      padding: 12px 16px;
+      margin: 5px 0;
+      background: #f5f8f8;
+      border-left: 3px solid #83ac9f;
+      border-radius: 0 6px 6px 0;
+    }
+    .gap { display: inline-block; max-width: 100%; color: var(--muted); }
+    .gap.current { background: #fff0ce; color: #774300; padding: 0 4px; border-radius: 4px; }
+    .gap .blank { padding: 0; color: inherit; border: 0; line-height: 1.4; font-size: 17px; }
+    .filled strong { color: var(--green); text-decoration: underline; text-underline-offset: 4px; }
+    .blank {
+      display: inline-block;
+      min-width: 56px;
+      padding: 0 6px;
+      text-align: center;
+      border-bottom: 2px solid var(--blue);
+      color: var(--blue);
+      font-weight: 700;
+    }
+    .signal {
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: var(--amber-soft);
+      color: var(--amber);
+      font-weight: 600;
+    }
+    .evidence {
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: var(--blue-soft);
+      color: var(--blue);
+      font-weight: 600;
+    }
+
+    /* Semantic badges */
+    .tag {
+      display: inline-block;
+      padding: 1px 7px;
+      margin: 0 4px 2px 0;
+      border-radius: 4px;
+      font-size: 12.5px;
+      font-weight: 600;
+      line-height: 1.5;
+      background: var(--soft);
+      color: var(--ink);
+      white-space: nowrap;
+    }
+    .tag-blue { background: var(--blue-soft); color: var(--blue); }
+    .tag-amber { background: var(--amber-soft); color: var(--amber); }
+    .tag-ok { background: var(--green-soft); color: var(--green); border: 1px solid var(--green-line); }
+    .tag-no { background: var(--red-soft); color: var(--red); border: 1px solid var(--red-line); }
+
+    /* Step chain for grammar filling judgment paths */
+    .question-block .route { font-size: 14px; color: var(--green); margin-bottom: 10px; }
+    .step-chain {
+      list-style: none;
+      margin: 12px 0 0;
+      padding: 0;
+    }
+    .step-item {
+      position: relative;
+      padding: 0 0 10px 34px;
+      font-size: 15px;
+    }
+    .step-item::before {
+      content: "";
+      position: absolute;
+      left: 11px;
+      top: 24px;
+      bottom: 0;
+      width: 1.5px;
+      background: var(--line);
+    }
+    .step-item:last-child { padding-bottom: 0; }
+    .step-item:last-child::before { display: none; }
+    .step-dot {
+      position: absolute;
+      left: 0;
+      top: 1px;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--blue-soft);
+      color: var(--blue);
+      border: 1px solid #cadfd8;
+    }
+    .step-item.is-pass { color: var(--muted); }
+    .step-item.is-pass .step-dot {
+      background: var(--red-soft);
+      color: var(--red);
+      border-color: var(--red-line);
+    }
+    .step-item.is-hit .step-dot {
+      background: var(--green-soft);
+      color: var(--green);
+      border-color: var(--green-line);
+    }
+    .step-title { font-weight: 600; color: var(--ink); }
+    .step-item.is-pass .step-title { color: #5b6773; }
+    .step-body { margin-top: 2px; font-size: 14.8px; }
+    .clause {
+      display: flex;
+      gap: 4px 22px;
+      flex-wrap: wrap;
+      padding: 7px 0;
+      border-bottom: 1px solid var(--line);
+      color: var(--muted);
+    }
+    .clause b { min-width: 84px; color: var(--ink); }
+    .clause em { font-style: normal; font-weight: 600; color: var(--ink); }
+    .structure p { margin-top: 9px; }
+    .sequence {
+      display: flex;
+      align-items: center;
+      justify-content: space-evenly;
+      background: var(--soft);
+      margin: 10px 0;
+      padding: 10px;
+      gap: 10px;
+      font-size: 14px;
+    }
+    .sequence i { font-style: normal; font-size: 22px; color: var(--green); }
+    .sequence b { color: var(--green); }
+
+    /* Option list for cloze and seven-choose-five */
+    .option-list {
+      list-style: none;
+      margin: 10px 0 0;
+      padding: 0;
+      border-top: 1px solid var(--line);
+    }
+    .option-row {
+      display: grid;
+      grid-template-columns: 36px minmax(110px, 160px) 1fr;
+      gap: 10px;
+      align-items: baseline;
+      padding: 9px 10px;
+      border-bottom: 1px solid var(--line);
+      font-size: 15px;
+    }
+    .option-row.is-hit { background: var(--green-soft); }
+    .option-row.is-no { color: var(--muted); }
+    .opt-key { font-weight: 700; color: var(--ink); }
+    .option-row.is-hit .opt-key, .option-row.is-hit .opt-word { color: var(--answer); }
+    .opt-word { font-weight: 600; color: var(--ink); }
+    .option-row.is-no .opt-word { text-decoration: line-through; text-decoration-color: #d6a4a4; }
+    .opt-note { font-size: 14.5px; }
+
+    .pool-list {
+      list-style: none;
+      margin: 8px 0 0;
+      padding: 0;
+      border-top: 1px solid var(--line);
+    }
+    .pool-item {
+      padding: 11px 4px;
+      border-bottom: 1px dashed var(--line);
+    }
+    .pool-item:last-child { border-bottom: none; }
+    .pool-en { font-size: 15.5px; font-weight: 500; }
+    .pool-marks { margin-top: 5px; font-size: 14.5px; color: var(--muted); }
+
+    .check-table tr.is-hit { background: var(--green-soft); }
+    .check-table tr.is-no td:first-child { color: var(--red); }
+
+    .answer-bar {
+      margin: 10px 0;
+      padding: 6px 14px;
+      width: fit-content;
+      max-width: 100%;
+      background: var(--answer);
+      border-radius: 5px;
+      color: white;
+      font-weight: 700;
+      font-size: 15.5px;
+    }
+    .note-bar {
+      margin-top: 12px;
+      padding: 10px 14px;
+      background: var(--soft);
+      border-left: 3px solid var(--blue);
+      border-radius: 0 6px 6px 0;
+      font-size: 14.5px;
+      color: var(--ink);
+    }
+
+    .float {
+      position: fixed;
+      bottom: 14px;
+      right: 14px;
+      text-decoration: none;
+      background: var(--green);
+      color: white;
+      padding: 9px 14px;
+      border-radius: 6px;
+      font-size: 13px;
+      box-shadow: 0 2px 8px #0001;
+    }
+    .flash .q-head, .flash:not(:has(.q-head)) { animation: flash 1.8s ease-out; }
+    @keyframes flash { 0%, 50% { background: var(--flash, #d6efe5); } }
+
+    /* Responsive tweaks for portrait tablet & narrow screens */
+    @media (max-width: 900px) {
+      .overview { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .cell:nth-child(n+3) { border-top: 1px solid var(--line); }
+    }
+    @media (max-width: 720px) {
+      .page {
+        margin: 0;
+        border: none;
+        border-radius: 0;
+        padding: 17px 14px 70px;
+      }
+      .topbar-inner { padding: 7px 12px; }
+      .nav-links { grid-template-columns: 1fr auto; gap: 3px; }
+      #show-all { grid-column: 2; grid-row: 1; padding: 0 9px; font-size: 13px; }
+      .section-tabs { grid-column: 1 / -1; grid-row: 2; justify-content: space-between; gap: 0; }
+      .section-tab { font-size: 12px; padding: 0 5px; min-height: 34px; }
+      h1 { font-size: 21px; }
+      .subtitle { font-size: 13px; }
+      .cell { padding: 8px 2px; gap: 1px 5px; }
+      .cell .ans-cell { font-size: 16px; }
+      .cell small { font-size: 11px; }
+      .cell b, .back { font-size: 12px; }
+      .question-block { padding: 18px 0; }
+      .q-head { gap: 7px; }
+      .q-head h2, .ans { font-size: 17px; }
+      .tag { font-size: 11px; padding: 2px 4px; white-space: normal; }
+      .clause { gap: 4px 12px; }
+      .clause b { width: 100%; }
+      .sentence-box, .filled { font-size: 18px; }
+      .question-block .sentence-box, .sentence-box { padding: 9px 10px; }
+      .step-item { padding-left: 30px; }
+      .sequence { font-size: 13px; }
+      .float { bottom: 8px; right: 8px; padding: 7px 10px; }
+      .option-row {
+        grid-template-columns: 32px 1fr;
+      }
+      .opt-note {
+        grid-column: 2;
+      }
+    }
+
+    .cell .ans-cell, .show-all .cell .method { display: none; }
+    .show-all .cell .ans-cell { display: inline; }
+    .method { color: var(--green); font-size: 14px; font-weight: 600; }
+    .choices { display: flex; flex-wrap: wrap; gap: 5px 20px; margin: 10px 0; }
+    .choices span { font: 17px/1.5 Georgia, serif; flex: 1 0 122px; }
+    .choices b { color: var(--muted); }
+    .question-block a, summary { color: var(--green); }
+    .q-head .back { margin-left: auto; }
+    .solution {
+      --inset: 16px;
+      margin-top: 20px;
+      padding-inline: var(--inset);
+      border: 1.5px solid #8cc9ae;
+      border-radius: 8px;
+      background: #f5fbf8;
+    }
+    .solution[open] { padding-bottom: 14px; }
+    summary { cursor: pointer; font-weight: 600; padding: 6px 0; }
+    .solution > summary {
+      margin-inline: calc(-1 * var(--inset));
+      padding: 9px var(--inset);
+      color: var(--answer);
+      background: #ddf3e8;
+      border-radius: 6px;
+    }
+    .solution > summary:hover { background: #cfebde; }
+    .solution[open] > summary {
+      border-radius: 6px 6px 0 0;
+    }
+    .solution .answer-bar {
+      padding: 0;
+      background: none;
+      color: var(--answer);
+      font-size: 19px;
+    }
+    .solution .option-row.is-hit { background: #d5f0e2; }
+    .solution .note-bar { background: transparent; padding-block: 2px; }
+    @media (max-width: 720px) {
+      .solution { --inset: 10px; }
+    }
+    .return-label, .pending, .pending a, .backfill .route,
+    .backfill .q-head :is(h2, .back, .tag) { color: var(--return); }
+    .backfill { --flash: #ffdfb8; }
+    .backfill .q-head, .pending {
+      background: var(--return-soft);
+      border: 0;
+      border-left: 4px solid var(--return-line);
+      padding: 9px 12px;
+    }
+    .backfill .tag { background: #ffdfbb; }
+    .backfill .sentence-box { background: #fffbf6; border-left-color: var(--return-line); }
+    .translation { color: var(--muted); font-size: 15px; padding-top: 8px; }
+    .vocabulary, .full-translation { border-top: 2px solid var(--green-line); padding-top: 12px; }
+    .vocabulary summary, .full-translation summary { font-size: 18px; }
+    .full-translation { margin-top: 12px; }
+    .full-translation p { line-height: 1.95; margin: 10px 0; text-indent: 2em; }
+    .vocabulary label { font-size: 14px; cursor: pointer; }
+    #show-meanings { accent-color: var(--green); vertical-align: middle; }
+    .vocab-group { border-top: 1px solid var(--line); padding: 10px 0; break-inside: avoid; }
+    .vocab-group:first-of-type { margin-top: 12px; }
+    .vocab-group a { color: var(--green); font-size: 14px; font-weight: 600; }
+    .vocab-group dl { margin: 4px 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    .vocab-group dt span, .vocab-group dd { color: var(--muted); font-size: 14px; }
+    .vocab-group dt b { font: bold 17px Georgia, serif; }
+    .vocab-group dl > div { overflow-wrap: anywhere; }
+    .vocab-group dd { margin: 0; }
+    .vocab-group .collocation { margin-top: 3px; color: var(--ink); font: 15px/1.4 Georgia, serif; }
+    @media (max-width: 720px) { .vocab-group dl { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media screen { #show-meanings:not(:checked) ~ .vocab-group .meaning { visibility: hidden; } }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media print {
+      @page { size: A4; margin: 13mm; }
+      body { background: #fff; font-size: 12pt; }
+      .back, .float, .topbar { display: none !important; }
+      .vocabulary { break-before: page; }
+      .vocabulary input, .vocabulary label { display: none; }
+      .page {
+        max-width: none;
+        margin: 0;
+        border: none;
+        padding: 0;
+      }
+      .overview { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+      .cell { display: block; padding: 5px; }
+      .cell small { display: block; }
+      .cell b { margin-right: 5px; }
+      .cell .ans-cell { font-size: 14px; }
+      .question-block { padding: 5px 0; }
+      .q-head, h3 { break-after: avoid; }
+      .step-item, .structure, .filled, .sentence-box { break-inside: avoid; }
+      .step-item, .structure, .translation, .small, .question-block .route { font-size: 10pt; line-height: 1.55; }
+      .sentence-box, .filled { font-size: 12pt; }
+      .exam-section.is-hidden { display: block !important; }
+      .exam-section + .exam-section { break-before: page; }
+      .sentence-box, .gap.current, .solution > summary, .option-row.is-hit, .check-table tr.is-hit, .overview-group {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <nav class="nav-links" aria-label="题型筛选">
+        <strong>完形填空 · 41–55</strong>
+  <div class="section-tabs"><button type="button" class="section-tab" data-target="all">全部</button><button type="button" class="section-tab" data-target="形容词和副词">形容词和副词</button><button type="button" class="section-tab" data-target="动词短语">动词短语</button><button type="button" class="section-tab" data-target="动词">动词</button><button type="button" class="section-tab" data-target="名词">名词</button></div>
+  <button type="button" class="tool-btn" id="show-all" aria-pressed="false">展开全部答案</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page" id="answers">
+    <h1>后院里的一碟蜂蜜</h1>
+    <p class="subtitle">成都一诊英语完形填空解析 · 第 41–55 题</p>
+    <section class="difficulty" aria-label="整篇难度预估">
+    <div class="rating">难度预估 <span role="img" aria-label="4 星，满分 5 星">★★★★☆</span> 较难</div>
+    <div class="kind-counts"><span>动词 <b>5</b></span><span>动词短语 <b>1</b></span><span>名词 <b>3</b></span><span>形容词 <b>5</b></span><span>副词 <b>1</b></span></div>
+    <p>形容词和副词占了六题，几组对比很鲜明。难在几种鸟接连出现，动作没变，对象却换了；有些选项单看一句都说得通，需要把前后两段连起来。</p>
+  </section>
+
+    <nav class="overview" aria-label="题号表"><a class="cell" href="#q-41"><b>41</b>
+  <span class="method">描述的合理性</span><span class="ans-cell">A. normally</span>
+  <small>副词</small></a><a class="cell" href="#q-42"><b>42</b>
+  <span class="method">动词及动词短语的使用条件</span><span class="ans-cell">D. live through</span>
+  <small>动词短语</small></a><a class="cell" href="#q-43"><b>43</b>
+  <span class="method">动作对象的合理性</span><span class="ans-cell">A. discourage</span>
+  <small>动词</small></a><a class="cell" href="#q-44"><b>44</b>
+  <span class="method">描述的合理性</span><span class="ans-cell">B. greater</span>
+  <small>形容词</small></a><a class="cell" href="#q-45"><b>45</b>
+  <span class="method">描述的合理性</span><span class="ans-cell">D. thin</span>
+  <small>形容词</small></a><a class="cell" href="#q-46"><b>46</b>
+  <span class="method">动作之间的逻辑关系</span><span class="ans-cell">B. guarding</span>
+  <small>动词</small></a><a class="cell" href="#q-47"><b>47</b>
+  <span class="method">正负态度</span><span class="ans-cell">C. gone</span>
+  <small>形容词 <span class="return-label">· 52 后回填</span></small></a><a class="cell" href="#q-48"><b>48</b>
+  <span class="method">动作之间的逻辑关系</span><span class="ans-cell">D. created</span>
+  <small>动词</small></a><a class="cell" href="#q-49"><b>49</b>
+  <span class="method">描述的合理性</span><span class="ans-cell">C. artificial</span>
+  <small>形容词</small></a><a class="cell" href="#q-50"><b>50</b>
+  <span class="method">动作之间的逻辑关系</span><span class="ans-cell">A. gather</span>
+  <small>动词</small></a><a class="cell" href="#q-51"><b>51</b>
+  <span class="method">抽象概念的相关内容</span><span class="ans-cell">A. advantage</span>
+  <small>名词</small></a><a class="cell" href="#q-52"><b>52</b>
+  <span class="method">动作之间的逻辑关系</span><span class="ans-cell">C. fight</span>
+  <small>动词</small></a><a class="cell" href="#q-53"><b>53</b>
+  <span class="method">人物、事物的前后呼应</span><span class="ans-cell">B. dish</span>
+  <small>名词</small></a><a class="cell" href="#q-54"><b>54</b>
+  <span class="method">抽象概念的相关内容</span><span class="ans-cell">B. balance</span>
+  <small>名词</small></a><a class="cell" href="#q-55"><b>55</b>
+  <span class="method">正负态度</span><span class="ans-cell">C. hopeful</span>
+  <small>形容词</small></a></nav><article class="question-block exam-section" data-section="cloze" data-kind="形容词和副词" id="q-41">
+    <div class="q-head"><h2>第 41 题</h2>
+      <span class="tag tag-blue">副词 · 描述的合理性</span>
+      <a class="back" href="#answers">↑ 题号表</a></div>
+    <div class="sentence-box">The error took place last autumn when I offered honey to the birds in my neighbourhood. Our grevilleas, which would <span class="gap current">(41) <span class="blank">______</span></span> attract them, hadn’t flowered, and my temporary food supply would hopefully see Australia’s native birds <span class="gap">(42) <span class="blank">______</span></span> the winter.</div>
+    <div class="choices"><span><b>A.</b> normally</span><span><b>B.</b> strangely</span><span><b>C.</b> eventually</span><span><b>D.</b> seemingly</span></div>
+    <ol class="step-chain"><li class="step-item"><span class="step-dot">1</span>形容词和副词有三种思路：① 正负态度　② 描述的合理性　③ 特殊副词的逻辑作用。</li><li class="step-item"><span class="step-dot">2</span>这个副词描述 <strong class="evidence">attract</strong>。先跳过两个逗号中间的话，看看我为什么偏偏在这个秋天要临时喂鸟。</li><li class="step-item"><span class="step-dot">3</span>花开了会招鸟来，这事奇怪吗？这回跟以往不一样的，究竟是花会招鸟，还是花没开？</li><li class="step-item"><span class="step-dot">4</span>试试 eventually。作者讲了鸟等了多久、最后才来吗？</li><li class="step-item"><span class="step-dot">5</span>seemingly 是“看起来似乎”。我特意拿蜂蜜来补缺，前面需要交代的是花往常起的作用，还是我看不准花到底招不招鸟？</li></ol><details class="solution"><summary>第 41 题 · 答案与辨析</summary>
+    <div class="answer-bar">A. normally</div><p>把 <strong class="evidence">hadn’t flowered</strong> 和 <strong class="evidence">temporary food supply</strong> 连起来：这回花没开，我才临时拿蜂蜜顶上。插在中间的那句话，正好交代平时开花会把鸟引来。开头说的 <strong class="evidence">error</strong> 是我喂鸟这件事，别把它当成花招鸟很奇怪。</p>
+    <ul class="option-list"><li class="option-row is-hit">
+    <span class="opt-key">A</span><span class="opt-word">normally</span>
+    <span class="opt-note">通常，平常。交代常态，和这一次没开花形成对照。</span></li><li class="option-row is-no">
+    <span class="opt-key">B</span><span class="opt-word">strangely</span>
+    <span class="opt-note">奇怪地。作者没有对花能吸引鸟感到意外。</span></li><li class="option-row is-no">
+    <span class="opt-key">C</span><span class="opt-word">eventually</span>
+    <span class="opt-note">最终。没有写经过一段过程，鸟终于被吸引过来。</span></li><li class="option-row is-no">
+    <span class="opt-key">D</span><span class="opt-word">seemingly</span>
+    <span class="opt-note">看上去似乎。没有在讨论表面看起来如此、实际是否如此。</span></li></ul>
+    
+    
+  </details>
+    </article><article class="question-block exam-section" data-section="cloze" data-kind="动词短语" id="q-42">
+    <div class="q-head"><h2>第 42 题</h2>
+      <span class="tag tag-blue">动词短语 · 动词及动词短语的使用条件</span>
+      <a class="back" href="#answers">↑ 题号表</a></div>
+    <div class="sentence-box">The error took place last autumn when I offered honey to the birds in my neighbourhood. […] my temporary food supply would hopefully see Australia’s native birds <span class="gap current">(42) <span class="blank">______</span></span> the winter.</div>
+    <div class="choices"><span><b>A.</b> wait for</span><span><b>B.</b> recover from</span><span><b>C.</b> step into</span><span><b>D.</b> live through</span></div>
+    <ol class="step-chain"><li class="step-item"><span class="step-dot">1</span>动词和动词短语有四种思路：① 动作发出者的合理性　② 动作对象的合理性　③ 动作之间的逻辑关系　④ 动词及动词短语的使用条件。</li><li class="step-item"><span class="step-dot">2</span>把四个短语都接上 <strong class="evidence">the winter</strong>。先找我开始喂鸟的季节。recover from the winter，说鸟从这场冬天的影响中恢复过来，时间对得上吗？</li><li class="step-item"><span class="step-dot">3</span>wait for 是等冬天来。等冬天来，本身就是我想帮鸟办到的事吗？</li><li class="step-item"><span class="step-dot">4</span>重点比 step into 和 live through。刚到冬天第一天，哪件事就已经办到了？哪件事还得看接下来的几个月有没有吃的？</li></ol><details class="solution"><summary>第 42 题 · 答案与辨析</summary>
+    <div class="answer-bar">D. live through</div><p>当时是 <strong class="evidence">last autumn</strong>，冬天还在后头。冬天一到，鸟就算进入冬季了，可这时还不能说它们熬过了冬天。<strong class="evidence">food supply</strong> 能帮上忙的，恰恰是让鸟在这段日子里活下来。</p>
+    <ul class="option-list"><li class="option-row is-no">
+    <span class="opt-key">A</span><span class="opt-word">wait for</span>
+    <span class="opt-note">等待……到来。只交代等候，没有说明食物能帮鸟解决什么困难。</span></li><li class="option-row is-no">
+    <span class="opt-key">B</span><span class="opt-word">recover from</span>
+    <span class="opt-note">从……中恢复过来。要先经受影响，再谈恢复。</span></li><li class="option-row is-no">
+    <span class="opt-key">C</span><span class="opt-word">step into</span>
+    <span class="opt-note">跨入，进入。只说到季节的起点。</span></li><li class="option-row is-hit">
+    <span class="opt-key">D</span><span class="opt-word">live through</span>
+    <span class="opt-note">熬过，经历……而活下来。说的是整个冬季的生存。</span></li></ul>
+    
+    <p class="translation">我希望临时提供的食物能帮澳大利亚的本土鸟类熬过冬天。</p>
+  </details>
+    </article><article class="question-block exam-section" data-section="cloze" data-kind="动词" id="q-43">
+    <div class="q-head"><h2>第 43 题</h2>
+      <span class="tag tag-blue">动词 · 动作对象的合理性</span>
+      <a class="back" href="#answers">↑ 题号表</a></div>
+    <div class="sentence-box">With luck, native birds would <span class="gap current">(43) <span class="blank">______</span></span> invasion by common mynas (八哥).</div>
+    <div class="choices"><span><b>A.</b> discourage</span><span><b>B.</b> observe</span><span><b>C.</b> suffer</span><span><b>D.</b> report</span></div>
+    <ol class="step-chain"><li class="step-item"><span class="step-dot">1</span>动词后面跟的是 <strong class="evidence">invasion</strong>（入侵）。suffer invasion 能不能说？再把句首的 <strong class="evidence">With luck</strong> 带回来，这对本土鸟来说算走运吗？</li><li class="step-item"><span class="step-dot">2</span>observe，八哥来了，本土鸟在旁边看着。光看着，入侵这件事会有什么不同？</li><li class="step-item"><span class="step-dot">3</span>report，本土鸟要把入侵这件事报告给谁？</li><li class="step-item"><span class="step-dot">4</span>discourage 后面接人，可以说“使人泄气”；接一件不希望发生的事，意思是设法让它少发生。这里作者盼着八哥的入侵怎样？</li></ol><details class="solution"><summary>第 43 题 · 答案与辨析</summary>
+    <div class="answer-bar">A. discourage</div><p><strong class="evidence">With luck</strong> 要求接一个对本土鸟有利的结果。<strong class="evidence">invasion</strong> 是作者不希望发生的事，能遏制入侵才合他的心意。只看动词和宾语能否搭配，确实很容易留下 suffer。</p>
+    <ul class="option-list"><li class="option-row is-hit">
+    <span class="opt-key">A</span><span class="opt-word">discourage</span>
+    <span class="opt-note">遏制，阻止。让八哥不敢轻易入侵。</span></li><li class="option-row is-no">
+    <span class="opt-key">B</span><span class="opt-word">observe</span>
+    <span class="opt-note">观察。只是注意到入侵，看不出局面有何好转。</span></li><li class="option-row is-no">
+    <span class="opt-key">C</span><span class="opt-word">suffer</span>
+    <span class="opt-note">遭受。遭受入侵正与作者的愿望相反。</span></li><li class="option-row is-no">
+    <span class="opt-key">D</span><span class="opt-word">report</span>
+    <span class="opt-note">报告。文中没有传递消息的对象或任务。</span></li></ul>
+    <div class="note-bar"><b>再验证　</b>后面写 <strong class="evidence">One, whom we named Wally, forcefully saw off the mynas.</strong> 这里 see off 是赶走。作者盼的事起初确实发生了。</div>
+    
+  </details>
+    </article><article class="question-block exam-section" data-section="cloze" data-kind="形容词和副词" id="q-44">
+    <div class="q-head"><h2>第 44 题</h2>
+      <span class="tag tag-blue">形容词 · 描述的合理性</span>
+      <a class="back" href="#answers">↑ 题号表</a></div>
+    <div class="sentence-box">Our grevilleas, which would <span class="gap">(41) <span class="blank">______</span></span> attract them, hadn’t flowered […]<br>It worked, at first. Wattle birds visited in <span class="gap current">(44) <span class="blank">______</span></span> numbers.</div>
+    <div class="choices"><span><b>A.</b> smaller</span><span><b>B.</b> greater</span><span><b>C.</b> safer</span><span><b>D.</b> steadier</span></div>
+    <ol class="step-chain"><li class="step-item"><span class="step-dot">1</span>看到 <strong class="evidence">numbers</strong>，先把 smaller 和 greater 放一块儿。来得少了，还是多了？想想我拿蜂蜜补上了花的什么作用，再看 <strong class="evidence">It worked</strong>。</li><li class="step-item"><span class="step-dot">2</span>steadier 也像是好事。说来访数量更稳定，得知道原先每次来的数量有什么特点？</li><li class="step-item"><span class="step-dot">3</span>safer，作者说过来多少只才安全、来多少只就危险吗？</li></ol><details class="solution"><summary>第 44 题 · 答案与辨析</summary>
+    <div class="answer-bar">B. greater</div><p>花本来能 <strong class="evidence">attract them</strong>。现在换了蜂蜜，<strong class="evidence">It worked</strong> 说这办法起效了。拿来访数量说明吸引的效果，最直接的变化就是来的鸟更多了。</p>
+    <ul class="option-list"><li class="option-row is-no">
+    <span class="opt-key">A</span><span class="opt-word">smaller</span>
+    <span class="opt-note">更少的。来访数量减少，不能体现招鸟的效果。</span></li><li class="option-row is-hit">
+    <span class="opt-key">B</span><span class="opt-word">greater</span>
+    <span class="opt-note">更多的。great 修饰 numbers 指数量大，in greater numbers 即来得更多。</span></li><li class="option-row is-no">
+    <span class="opt-key">C</span><span class="opt-word">safer</span>
+    <span class="opt-note">更安全的。没有比较不同数量下的安全程度。</span></li><li class="option-row is-no">
+    <span class="opt-key">D</span><span class="opt-word">steadier</span>
+    <span class="opt-note">更稳定的。没有原来时多时少、现在波动变小的记录。</span></li></ul>
+    
+    
+  </details>
+    </article><article class="question-block exam-section" data-section="cloze" data-kind="形容词和副词" id="q-45">
+    <div class="q-head"><h2>第 45 题</h2>
+      <span class="tag tag-blue">形容词 · 描述的合理性</span>
+      <a class="back" href="#answers">↑ 题号表</a></div>
+    <div class="sentence-box">One, whom we named Wally, forcefully saw off the mynas. He arrived <span class="gap current">(45) <span class="blank">______</span></span> and pale, and I watched him grow fat and strong.</div>
+    <div class="choices"><span><b>A.</b> young</span><span><b>B.</b> shy</span><span><b>C.</b> dirty</span><span><b>D.</b> thin</span></div>
+    <ol class="step-chain"><li class="step-item"><span class="step-dot">1</span>把同一只鸟的两幅样子并排看：<strong class="evidence">arrived ___ and pale → grow fat and strong</strong>。盯住 fat，四项里哪一个正好写出了它来时身材上的反差？</li></ol><details class="solution"><summary>第 45 题 · 答案与辨析</summary>
+    <div class="answer-bar">D. thin</div><p><strong class="evidence">grow fat</strong> 说的是长胖了。前面写它刚来时的样子，thin 和 fat 刚好在比同一件事。别只看到 grow 就往年龄上想。</p>
+    <ul class="option-list"><li class="option-row is-no">
+    <span class="opt-key">A</span><span class="opt-word">young</span>
+    <span class="opt-note">年幼的。年幼的鸟也可以很胖，文中没比较年龄。</span></li><li class="option-row is-no">
+    <span class="opt-key">B</span><span class="opt-word">shy</span>
+    <span class="opt-note">胆怯的。没有从胆小到胆大的变化。</span></li><li class="option-row is-no">
+    <span class="opt-key">C</span><span class="opt-word">dirty</span>
+    <span class="opt-note">脏的。后面没说变干净。</span></li><li class="option-row is-hit">
+    <span class="opt-key">D</span><span class="opt-word">thin</span>
+    <span class="opt-note">瘦的。直接对应后来长胖。</span></li></ul>
+    
+    
+  </details>
+    </article><article class="question-block exam-section" data-section="cloze" data-kind="动词" id="q-46">
+    <div class="q-head"><h2>第 46 题</h2>
+      <span class="tag tag-blue">动词 · 动作之间的逻辑关系</span>
+      <a class="back" href="#answers">↑ 题号表</a></div>
+    <div class="sentence-box">One, whom we named Wally, forcefully saw off the mynas. […]<br>But then Wally began acting like a king, <span class="gap current">(46) <span class="blank">______</span></span> the honey dish and attacking any of his own species wanting a taste.</div>
+    <div class="choices"><span><b>A.</b> sharing</span><span><b>B.</b> guarding</span><span><b>C.</b> cleaning</span><span><b>D.</b> enjoying</span></div>
+    <ol class="step-chain"><li class="step-item"><span class="step-dot">1</span>刚才 Wally 赶走的是八哥，作者很满意。现在还是赶，怎么就有了 <strong class="evidence">But then</strong>？看清这次挨打的是谁。</li><li class="step-item"><span class="step-dot">2</span>同类想尝一口就挨打。说 Wally 在跟它们 sharing，说得通吗？</li><li class="step-item"><span class="step-dot">3</span>cleaning，哪儿写了碟子脏了，需要它来清理？</li><li class="step-item"><span class="step-dot">4</span>Wally 当然也能享用蜂蜜。可只要有别的鸟来尝，它就发起攻击。这个动作说明它对这碟蜂蜜还有什么打算？</li></ol><details class="solution"><summary>第 46 题 · 答案与辨析</summary>
+    <div class="answer-bar">B. guarding</div><p>先前它赶的是入侵的八哥，现在连 <strong class="evidence">his own species</strong> 也不放过。<strong class="evidence">any</strong> 说明不管哪只同类，想尝一口就会挨打。守着碟子不让别的鸟靠近，才解释得了这一连串攻击。</p>
+    <ul class="option-list"><li class="option-row is-no">
+    <span class="opt-key">A</span><span class="opt-word">sharing</span>
+    <span class="opt-note">分享。和不许同类尝一口的行为相反。</span></li><li class="option-row is-hit">
+    <span class="opt-key">B</span><span class="opt-word">guarding</span>
+    <span class="opt-note">守着，看守。它把食物当成自己的，谁靠近就赶谁。</span></li><li class="option-row is-no">
+    <span class="opt-key">C</span><span class="opt-word">cleaning</span>
+    <span class="opt-note">清理。攻击来吃蜜的鸟和清理碟子没有联系。</span></li><li class="option-row is-no">
+    <span class="opt-key">D</span><span class="opt-word">enjoying</span>
+    <span class="opt-note">享用。能说明自己在吃，解释不了为什么不让别人吃。</span></li></ul>
+    
+    
+  </details>
+    </article><article class="question-block exam-section" data-section="cloze" data-kind="形容词和副词" id="q-47">
+    <div class="q-head"><h2>第 47 题</h2>
+      <span class="tag tag-blue">形容词 · 正负态度</span>
+      <a class="back" href="#answers">↑ 题号表</a></div>
+    <div class="sentence-box">But then Wally began acting like a king, <span class="gap">(46) <span class="blank">______</span></span> the honey dish and attacking any of his own species wanting a taste. Currawongs and butcherbirds are the most sweet singers in my neighbourhood, and now they were <span class="gap current">(47) <span class="blank">______</span></span>.</div>
+    <div class="choices"><span><b>A.</b> back</span><span><b>B.</b> silent</span><span><b>C.</b> gone</span><span><b>D.</b> cautious</span></div>
+    <ol class="step-chain"><li class="step-item"><span class="step-dot">1</span>作者夸这两种鸟唱得最好听。接着 <strong class="evidence">and now</strong> 说到眼下的麻烦。要是它们 back，回来了，作者会把这当成坏事吗？之前写过它们离开吗？</li><li class="step-item"><span class="step-dot">2</span>cautious 得有小心试探的表现。前一句明写的是 Wally 攻击同类，有没有写这两种鸟怎样小心翼翼地过来？</li><li class="step-item"><span class="step-dot">3</span>看到 <strong class="evidence">singers</strong>，很容易想到 silent。可现在听不到歌声，能断定鸟还在这儿、只是不唱了吗？</li><li class="step-item"><span class="step-dot">4</span>先留 silent 和 gone。接着看看，作者还会写到鸟叫不叫，还是会交代院子里还剩谁？</li></ol><p class="note-bar pending">先留到第 52 题后　<a href="#return-47">跳到回填处</a></p>
+    </article><article class="question-block exam-section" data-section="cloze" data-kind="动词" id="q-48">
+    <div class="q-head"><h2>第 48 题</h2>
+      <span class="tag tag-blue">动词 · 动作之间的逻辑关系</span>
+      <a class="back" href="#answers">↑ 题号表</a></div>
+    <div class="sentence-box">The error took place last autumn when I offered honey to the birds in my neighbourhood. […] One, whom we named Wally, forcefully saw off the mynas. […]<br>But then Wally began acting like a king, <span class="gap">(46) <span class="blank">______</span></span> the honey dish and attacking any of his own species wanting a taste. […] I had removed one trouble, but <span class="gap current">(48) <span class="blank">______</span></span> another.</div>
+    <div class="choices"><span><b>A.</b> handled</span><span><b>B.</b> saved</span><span><b>C.</b> expected</span><span><b>D.</b> created</span></div>
+    <ol class="step-chain"><li class="step-item"><span class="step-dot">1</span>第 47 题还没定，不妨碍这题。Wally 赶走八哥，算我解决了一个麻烦。可它现在连同类也打。<strong class="evidence">another</strong> 后面省掉的是哪个词？</li><li class="step-item"><span class="step-dot">2</span>handled 是处理了。一个麻烦解决了，另一个我也处理了，这个 <strong class="evidence">but</strong> 转在哪儿？</li><li class="step-item"><span class="step-dot">3</span>save somebody trouble 是替人省麻烦。现在谁省事了？</li><li class="step-item"><span class="step-dot">4</span>expected 是预料到。回头看开头的 <strong class="evidence">error</strong>，作者在说自己早就料到了这件事，还是在反省自己的做法带来了什么后果？</li></ol><details class="solution"><summary>第 48 题 · 答案与辨析</summary>
+    <div class="answer-bar">D. created</div><p><strong class="evidence">another</strong> 指另一个 trouble。赶走八哥，少了一个麻烦；投喂却让 Wally 霸占食物，又添了一个。<strong class="evidence">removed</strong> 和 <strong class="evidence">created</strong> 针对同一个名词，动作方向正好相反。</p>
+    <ul class="option-list"><li class="option-row is-no">
+    <span class="opt-key">A</span><span class="opt-word">handled</span>
+    <span class="opt-note">处理了。与 removed 方向相近，而且到这里还没写我怎样处理第二个麻烦。</span></li><li class="option-row is-no">
+    <span class="opt-key">B</span><span class="opt-word">saved</span>
+    <span class="opt-note">省去，免去。又省去一个麻烦仍是好结果，接不上转折。</span></li><li class="option-row is-no">
+    <span class="opt-key">C</span><span class="opt-word">expected</span>
+    <span class="opt-note">预料到。写的是已经出现的后果，没有交代事先的预判。</span></li><li class="option-row is-hit">
+    <span class="opt-key">D</span><span class="opt-word">created</span>
+    <span class="opt-note">造成，惹出。create trouble 指惹出麻烦，与前面的消除麻烦相对。</span></li></ul>
+    
+    
+  </details>
+    </article><article class="question-block exam-section" data-section="cloze" data-kind="形容词和副词" id="q-49">
+    <div class="q-head"><h2>第 49 题</h2>
+      <span class="tag tag-blue">形容词 · 描述的合理性</span>
+      <a class="back" href="#answers">↑ 题号表</a></div>
+    <div class="sentence-box">I offered honey to the birds in my neighbourhood. […] my temporary food supply […]<br>I had ruined Wally’s natural need to save energy by providing him with a(an) <span class="gap current">(49) <span class="blank">______</span></span>, rich food source.</div>
+    <div class="choices"><span><b>A.</b> ordinary</span><span><b>B.</b> local</span><span><b>C.</b> artificial</span><span><b>D.</b> traditional</span></div>
+    <ol class="step-chain"><li class="step-item"><span class="step-dot">1</span>这题先看形容词到底在描述什么。<strong class="evidence">artificial honey</strong> 和 <strong class="evidence">an artificial food source</strong> 是一回事吗？蜂蜜可以是真的，可这么一碟吃的，是怎么到院子里来的？</li><li class="step-item"><span class="step-dot">2</span>local 看起来也说得通，碟子就在附近。可原来那些花也在附近，地点能把这两种食物来源分开吗？</li><li class="step-item"><span class="step-dot">3</span>再试 ordinary 和 traditional。开头说这是 <strong class="evidence">temporary</strong>，为了补上今年没开的花才有了这一碟。对 Wally 来说，这是平常的吃法，还是沿袭已久的吃法？</li><li class="step-item"><span class="step-dot">4</span>回到本句，哪一个词能和前面的 <strong class="evidence">natural</strong> 形成对照？</li></ol><details class="solution"><summary>第 49 题 · 答案与辨析</summary>
+    <div class="answer-bar">C. artificial</div><p>作者说的是 <strong class="evidence">food source</strong>，即鸟从哪儿获得食物。蜜可以是天然的，可把蜂蜜集中在碟子里供鸟取食，是 <strong class="evidence">I […] providing him with</strong>，由人安排的。人提供的食物来源改变了它原本的生活习惯。</p>
+    <ul class="option-list"><li class="option-row is-no">
+    <span class="opt-key">A</span><span class="opt-word">ordinary</span>
+    <span class="opt-note">普通的，寻常的。这次是在花没开时临时补上的食物。</span></li><li class="option-row is-no">
+    <span class="opt-key">B</span><span class="opt-word">local</span>
+    <span class="opt-note">当地的。地点没有变，变的是食物的供应方式。</span></li><li class="option-row is-hit">
+    <span class="opt-key">C</span><span class="opt-word">artificial</span>
+    <span class="opt-note">人为设置的。修饰食物来源，不是说蜂蜜由人工合成。</span></li><li class="option-row is-no">
+    <span class="opt-key">D</span><span class="opt-word">traditional</span>
+    <span class="opt-note">传统的，沿袭已久的。没有世代沿用这种方式的依据。</span></li></ul>
+    <div class="note-bar"><b>再验证　</b>下一句把碟子里的蜜和 <strong class="evidence">Nectar spreading across hundreds of flowers</strong> 放在一起比，一边由人摆好，一边自然分散在花里。</div>
+    
+  </details>
+    </article><article class="question-block exam-section" data-section="cloze" data-kind="动词" id="q-50">
+    <div class="q-head"><h2>第 50 题</h2>
+      <span class="tag tag-blue">动词 · 动作之间的逻辑关系</span>
+      <a class="back" href="#answers">↑ 题号表</a></div>
+    <div class="sentence-box">I had ruined Wally’s natural need to save energy by providing him with a(an) <span class="gap">(49) <span class="blank">______</span></span>, rich food source. Nectar (花蜜) spreading across hundreds of flowers required enormous effort to <span class="gap current">(50) <span class="blank">______</span></span>.</div>
+    <div class="choices"><span><b>A.</b> gather</span><span><b>B.</b> hide</span><span><b>C.</b> taste</span><span><b>D.</b> store</span></div>
+    <ol class="step-chain"><li class="step-item"><span class="step-dot">1</span>同样是蜜，一边盛在一个碟子里，一边散在 <strong class="evidence">hundreds of flowers</strong> 里。想想 Wally 得多做哪一步，才会这么费力？</li><li class="step-item"><span class="step-dot">2</span>taste，只想尝一口，非得飞上几百朵花吗？</li><li class="step-item"><span class="step-dot">3</span>藏起来也好，存起来也好，蜜总得先弄到手吧。散在几百朵花里，直接给哪一步添了麻烦？</li></ol><details class="solution"><summary>第 50 题 · 答案与辨析</summary>
+    <div class="answer-bar">A. gather</div><p>要吃到足够的花蜜，就得从一朵飞到另一朵，一点点采集。<strong class="evidence">spreading across hundreds of flowers</strong> 交代为什么费劲，<strong class="evidence">enormous effort</strong> 反过来帮我们排掉只尝一口。</p>
+    <ul class="option-list"><li class="option-row is-hit">
+    <span class="opt-key">A</span><span class="opt-word">gather</span>
+    <span class="opt-note">采集，收集。分散在许多花里，采起来才费力。</span></li><li class="option-row is-no">
+    <span class="opt-key">B</span><span class="opt-word">hide</span>
+    <span class="opt-note">藏起来。没有要把蜜藏到哪里、不让谁发现的情节。</span></li><li class="option-row is-no">
+    <span class="opt-key">C</span><span class="opt-word">taste</span>
+    <span class="opt-note">品尝。尝到味道不必跑遍许多朵花。</span></li><li class="option-row is-no">
+    <span class="opt-key">D</span><span class="opt-word">store</span>
+    <span class="opt-note">储存。没有留到以后再吃的安排，分散也不直接增加储存的难度。</span></li></ul>
+    
+    <p class="translation">要采集分散在数百朵花里的花蜜，得费很大的力气。</p>
+  </details>
+    </article><article class="question-block exam-section" data-section="cloze" data-kind="名词" id="q-51">
+    <div class="q-head"><h2>第 51 题</h2>
+      <span class="tag tag-blue">名词 · 抽象概念的相关内容</span>
+      <a class="back" href="#answers">↑ 题号表</a></div>
+    <div class="sentence-box">I watched him grow fat and strong. […] Wally began acting like a king, <span class="gap">(46) <span class="blank">______</span></span> the honey dish and attacking any of his own species wanting a taste. […]<br>Wally was using this new ecosystem to increase his <span class="gap current">(51) <span class="blank">______</span></span> over others of his kind.</div>
+    <div class="choices"><span><b>A.</b> advantage</span><span><b>B.</b> preference</span><span><b>C.</b> concern</span><span><b>D.</b> conflict</span></div>
+    <ol class="step-chain"><li class="step-item"><span class="step-dot">1</span>名词有四种思路：① 人物、事物的前后呼应　② 抽象概念的相关内容　③ 动作发出者及动作对象的合理性　④ 名词性质的合理性。</li><li class="step-item"><span class="step-dot">2</span>抽象名词找具体表现。Wally 自己吃得又肥又壮，别的同类连尝一口都要挨打。两边比一比，谁更容易吃到蜜？</li><li class="step-item"><span class="step-dot">3</span>看到 attacking，确实有 conflict。可要说“和同类的冲突”，通常说 conflict <strong class="evidence">with</strong> other birds。这里却是 his ___ <strong class="evidence">over</strong> others，空里要概括双方发生了什么，还是一方比另一方多了什么？</li><li class="step-item"><span class="step-dot">4</span>preference 是偏爱。Wally 更喜欢什么、不喜欢什么？文中拿来比较的两方是两种食物吗？</li><li class="step-item"><span class="step-dot">5</span>concern，其他鸟吃不着，它表现出一点替同类担心的意思了吗？</li></ol><details class="solution"><summary>第 51 题 · 答案与辨析</summary>
+    <div class="answer-bar">A. advantage</div><p>冲突确实发生了，但 <strong class="evidence">his […] over others</strong> 比较的是 Wally 和同类各自的处境。食物集中在一处，它能占住，其他鸟却吃不到。它借此扩大了自己相对于同类的优势。</p>
+    <ul class="option-list"><li class="option-row is-hit">
+    <span class="opt-key">A</span><span class="opt-word">advantage</span>
+    <span class="opt-note">优势，有利条件。an advantage over somebody 指相对于某人占有优势。</span></li><li class="option-row is-no">
+    <span class="opt-key">B</span><span class="opt-word">preference</span>
+    <span class="opt-note">偏爱。没有写它在几个对象中更喜欢哪一个。</span></li><li class="option-row is-no">
+    <span class="opt-key">C</span><span class="opt-word">concern</span>
+    <span class="opt-note">担忧，关切。它在排斥同类，没有关心同类的表现。</span></li><li class="option-row is-no">
+    <span class="opt-key">D</span><span class="opt-word">conflict</span>
+    <span class="opt-note">冲突。攻击是双方发生的冲突，空格概括的却是它一方占到的好处。</span></li></ul>
+    
+    
+  </details>
+    </article><article class="question-block exam-section" data-section="cloze" data-kind="动词" id="q-52">
+    <div class="q-head"><h2>第 52 题</h2>
+      <span class="tag tag-blue">动词 · 动作之间的逻辑关系</span>
+      <a class="back" href="#answers">↑ 题号表</a></div>
+    <div class="sentence-box">One, whom we named Wally, forcefully saw off the mynas. […]<br>Now, Wally had to <span class="gap current">(52) <span class="blank">______</span></span> alone against the mynas, which had returned to the back yard.</div>
+    <div class="choices"><span><b>A.</b> rest</span><span><b>B.</b> stand</span><span><b>C.</b> fight</span><span><b>D.</b> go</span></div>
+    <ol class="step-chain"><li class="step-item"><span class="step-dot">1</span>看见 <strong class="evidence">returned</strong>，先回去找同一批八哥头一回来时，Wally 是怎么对付它们的。哪一个词还特意写出了动作的力度？</li><li class="step-item"><span class="step-dot">2</span>把 alone 暂时拿开，动词和 <strong class="evidence">against the mynas</strong> 连着试。rest against 是靠在什么东西上，Wally 要靠在八哥身上休息吗？</li><li class="step-item"><span class="step-dot">3</span>stand against 可以表示抵抗，go against 也能表示对抗。再把 <strong class="evidence">alone</strong> 放回来：这回变的是有没有帮手。要把上一次用力赶鸟的动作也写出来，哪个词最直接？</li></ol><details class="solution"><summary>第 52 题 · 答案与辨析</summary>
+    <div class="answer-bar">C. fight</div><p><strong class="evidence">forcefully saw off</strong> 写它奋力赶走八哥。现在同一批对手又回来了，Wally 得独自跟它们搏斗。<strong class="evidence">alone</strong> 说明它独自应战，真正帮我们在几个表示对抗的词中作选择的是 <strong class="evidence">forcefully</strong> 和先前驱赶的动作。</p>
+    <ul class="option-list"><li class="option-row is-no">
+    <span class="opt-key">A</span><span class="opt-word">rest</span>
+    <span class="opt-note">休息；倚靠。靠着八哥休息，和上一次赶走它们的动作相反。</span></li><li class="option-row is-no">
+    <span class="opt-key">B</span><span class="opt-word">stand</span>
+    <span class="opt-note">抵抗，顶住。stand alone against 也讲得通，侧重独自抵挡，不如 fight 直接写出双方动手争斗。</span></li><li class="option-row is-hit">
+    <span class="opt-key">C</span><span class="opt-word">fight</span>
+    <span class="opt-note">搏斗，抗击。最贴近之前奋力驱赶、现在再次迎战的动作。</span></li><li class="option-row is-no">
+    <span class="opt-key">D</span><span class="opt-word">go</span>
+    <span class="opt-note">对抗，跟……作对。能表示双方对立，但没具体写出怎样对抗。</span></li></ul>
+    
+    <p class="translation">现在八哥又回到了后院，Wally 只得独自跟它们搏斗。</p>
+  </details>
+    </article><article class="question-block exam-section backfill" data-section="cloze" data-kind="形容词和副词" id="return-47">
+    <div class="q-head"><h2>回填第 47 题</h2>
+      <span class="tag tag-blue">形容词 · 描述的合理性</span>
+      <a class="back" href="#q-47">回到初判</a></div>
+    <div class="sentence-box">Currawongs and butcherbirds are the most sweet singers in my neighbourhood, and now they were <span class="gap current">(47) <span class="blank">______</span></span>. […]<br>Now, Wally had to <span class="gap">(52) <span class="blank">______</span></span> alone against the mynas, which had returned to the back yard.</div>
+    <div class="choices"><span><b>A.</b> back</span><span><b>B.</b> silent</span><span><b>C.</b> gone</span><span><b>D.</b> cautious</span></div>
+    <ol class="step-chain"><li class="step-item"><span class="step-dot">1</span>刚才留了 silent 和 gone。先不管第 52 空填什么，找一个词，看看现在有多少鸟和 Wally 一起对付八哥。</li><li class="step-item"><span class="step-dot">2</span>假如那两种鸟只是不唱歌了，跟 Wally 有没有同伴一起对付八哥，有直接关系吗？</li><li class="step-item"><span class="step-dot">3</span>反过来看，哪一种变化既能让作者少了两种好听的歌声，又能接上 Wally 眼下的处境？</li></ol><details class="solution"><summary>第 47 题 · 答案与辨析</summary>
+    <div class="answer-bar">C. gone</div><p>我更倾向 <strong class="evidence">gone</strong>。前面写 Wally 排斥别的鸟，后面写它只能 <strong class="evidence">alone</strong> 独自应付八哥。那两种鸟不再来，能把这两处变化连起来。<strong class="evidence">silent</strong> 和 singers 在字面上很搭，却只交代了声音。要留意，独自应战不等于院子里绝对没有别的鸟，这里比的是哪种解释更有依据。</p>
+    <ul class="option-list"><li class="option-row is-no">
+    <span class="opt-key">A</span><span class="opt-word">back</span>
+    <span class="opt-note">回来了。前面没交代这两种鸟先离开；后面明确说回来的才是八哥。</span></li><li class="option-row is-no">
+    <span class="opt-key">B</span><span class="opt-word">silent</span>
+    <span class="opt-note">不出声的。能与歌声形成反差，但不再鸣唱本身解释不了 Wally 为什么没有帮手。</span></li><li class="option-row is-hit">
+    <span class="opt-key">C</span><span class="opt-word">gone</span>
+    <span class="opt-note">离开了，不见了。与霸占食物、排斥其他鸟和后来落单的情节都接得上。</span></li><li class="option-row is-no">
+    <span class="opt-key">D</span><span class="opt-word">cautious</span>
+    <span class="opt-note">谨慎的。没有描写它们仍来觅食但行动格外小心。</span></li></ul>
+    
+    
+  </details>
+    </article><article class="question-block exam-section" data-section="cloze" data-kind="名词" id="q-53">
+    <div class="q-head"><h2>第 53 题</h2>
+      <span class="tag tag-blue">名词 · 人物、事物的前后呼应</span>
+      <a class="back" href="#answers">↑ 题号表</a></div>
+    <div class="sentence-box">Wally began acting like a king, <span class="gap">(46) <span class="blank">______</span></span> the honey dish […] Nectar (花蜜) spreading across hundreds of flowers required enormous effort to <span class="gap">(50) <span class="blank">______</span></span>. […]<br>I hid the <span class="gap current">(53) <span class="blank">______</span></span>, hoping Wally would return to his wild ways.</div>
+    <div class="choices"><span><b>A.</b> feelings</span><span><b>B.</b> dish</span><span><b>C.</b> truth</span><span><b>D.</b> flowers</span></div>
+    <ol class="step-chain"><li class="step-item"><span class="step-dot">1</span>hide feelings 和 hide the truth 都说得通。可我把心事瞒住，Wally 明天来吃东西时会有什么不同？</li><li class="step-item"><span class="step-dot">2</span>前文有两样实物，<strong class="evidence">dish</strong> 和 <strong class="evidence">flowers</strong>。我想让它重新自己找吃的，该把哪一样留给它，哪一样收起来？</li></ol><details class="solution"><summary>第 53 题 · 答案与辨析</summary>
+    <div class="answer-bar">B. dish</div><p><strong class="evidence">the dish</strong> 呼应前面的 <strong class="evidence">the honey dish</strong>。收走现成的食物，Wally 才有理由重新去花间觅食。两样东西在上文都出现过，靠 <strong class="evidence">return to his wild ways</strong> 才能分开。</p>
+    <ul class="option-list"><li class="option-row is-no">
+    <span class="opt-key">A</span><span class="opt-word">feelings</span>
+    <span class="opt-note">感受，情绪。隐藏情绪不会改变 Wally 获得食物的方式。</span></li><li class="option-row is-hit">
+    <span class="opt-key">B</span><span class="opt-word">dish</span>
+    <span class="opt-note">碟子。正是先前用来盛蜂蜜的那只。</span></li><li class="option-row is-no">
+    <span class="opt-key">C</span><span class="opt-word">truth</span>
+    <span class="opt-note">真相。没有要瞒谁的情节，隐瞒也解决不了觅食问题。</span></li><li class="option-row is-no">
+    <span class="opt-key">D</span><span class="opt-word">flowers</span>
+    <span class="opt-note">花朵。花本来就是它自然取食的地方，藏起来反而妨碍它觅食。</span></li></ul>
+    
+    
+  </details>
+    </article><article class="question-block exam-section" data-section="cloze" data-kind="名词" id="q-54">
+    <div class="q-head"><h2>第 54 题</h2>
+      <span class="tag tag-blue">名词 · 抽象概念的相关内容</span>
+      <a class="back" href="#answers">↑ 题号表</a></div>
+    <div class="sentence-box">Currawongs and butcherbirds are the most sweet singers in my neighbourhood […] Wally was using this new ecosystem to increase his <span class="gap">(51) <span class="blank">______</span></span> over others of his kind. […]<br>I hid the <span class="gap">(53) <span class="blank">______</span></span>, hoping Wally would return to his wild ways. It’s too early to tell if this effort to restore nature’s original <span class="gap current">(54) <span class="blank">______</span></span> will work.</div>
+    <div class="choices"><span><b>A.</b> beauty</span><span><b>B.</b> balance</span><span><b>C.</b> silence</span><span><b>D.</b> scenery</span></div>
+    <ol class="step-chain"><li class="step-item"><span class="step-dot">1</span>看到 <strong class="evidence">restore</strong>，先倒过来问：放了这碟蜜以后，原来的什么东西被破坏了？回到 <strong class="evidence">this new ecosystem</strong> 那一句找。</li><li class="step-item"><span class="step-dot">2</span>beauty 和 scenery 都能跟大自然联系起来。作者花了一段写后院的景色变难看了吗？</li><li class="step-item"><span class="step-dot">3</span>silence，要恢复往日的寂静？想想作者先前是嫌那两种鸟吵，还是喜欢听它们唱歌？</li><li class="step-item"><span class="step-dot">4</span>把 Wally 和别的鸟放在一起看。原来食物分散在许多朵花里，后来一只鸟就能霸住。收起碟子，作者想改变的是什么？</li></ol><details class="solution"><summary>第 54 题 · 答案与辨析</summary>
+    <div class="answer-bar">B. balance</div><p><strong class="evidence">this new ecosystem</strong> 里，Wally 占住一碟蜜，就能把其他鸟排挤在外。作者撤掉人为提供的食物，想让鸟群之间的关系回到原来的状态。被打破、又要恢复的是自然界原有的平衡。</p>
+    <ul class="option-list"><li class="option-row is-no">
+    <span class="opt-key">A</span><span class="opt-word">beauty</span>
+    <span class="opt-note">美，美好。范围很宽，没具体点出鸟群之间发生的变化。</span></li><li class="option-row is-hit">
+    <span class="opt-key">B</span><span class="opt-word">balance</span>
+    <span class="opt-note">平衡。能概括食物分布改变后，一只鸟独占资源造成的问题。</span></li><li class="option-row is-no">
+    <span class="opt-key">C</span><span class="opt-word">silence</span>
+    <span class="opt-note">寂静。作者欣赏鸟鸣，安静不是他追求的结果。</span></li><li class="option-row is-no">
+    <span class="opt-key">D</span><span class="opt-word">scenery</span>
+    <span class="opt-note">景色，风光。从头到尾的问题都不在后院的景观。</span></li></ul>
+    
+    
+  </details>
+    </article><article class="question-block exam-section" data-section="cloze" data-kind="形容词和副词" id="q-55">
+    <div class="q-head"><h2>第 55 题</h2>
+      <span class="tag tag-blue">形容词 · 正负态度</span>
+      <a class="back" href="#answers">↑ 题号表</a></div>
+    <div class="sentence-box">It’s too early to tell if this effort to restore nature’s original <span class="gap">(54) <span class="blank">______</span></span> will work. But I am <span class="gap current">(55) <span class="blank">______</span></span>. For in nature, a new season always comes.</div>
+    <div class="choices"><span><b>A.</b> careful</span><span><b>B.</b> grateful</span><span><b>C.</b> hopeful</span><span><b>D.</b> doubtful</span></div>
+    <ol class="step-chain"><li class="step-item"><span class="step-dot">1</span>先试 doubtful。“现在还说不准有没有用，<strong class="evidence">但</strong>我心里没什么把握。”后半句跟前半句，是转了个方向，还是顺着说下去了？</li><li class="step-item"><span class="step-dot">2</span>careful 是做事谨慎。作者接下来交代了他做哪件事特别小心吗？</li><li class="step-item"><span class="step-dot">3</span>grateful，前面谁帮了作者什么忙，或有什么好结果已经值得他感谢了？</li><li class="step-item"><span class="step-dot">4</span>最后的 <strong class="evidence">For</strong> 是“因为”。结果还不知道，可作者偏偏说新一季 <strong class="evidence">always</strong> 会来。他从这件确定的事里，看到了什么？</li></ol><details class="solution"><summary>第 55 题 · 答案与辨析</summary>
+    <div class="answer-bar">C. hopeful</div><p><strong class="evidence">too early to tell</strong> 说现在还不能断定成效。<strong class="evidence">But</strong> 一转，事情还没定，我却对以后有期待。最后一句给出理由：<strong class="evidence">a new season always comes</strong>，自然总有重新开始的机会。有希望并不等于已经有把握。</p>
+    <ul class="option-list"><li class="option-row is-no">
+    <span class="opt-key">A</span><span class="opt-word">careful</span>
+    <span class="opt-note">谨慎的。新季节总会到来，解释不了做事为什么小心。</span></li><li class="option-row is-no">
+    <span class="opt-key">B</span><span class="opt-word">grateful</span>
+    <span class="opt-note">心怀感激的。没有写已经得到的帮助或值得庆幸的结果。</span></li><li class="option-row is-hit">
+    <span class="opt-key">C</span><span class="opt-word">hopeful</span>
+    <span class="opt-note">抱有希望的。尽管现在还看不出成效，依然期待转机。</span></li><li class="option-row is-no">
+    <span class="opt-key">D</span><span class="opt-word">doubtful</span>
+    <span class="opt-note">怀疑的，没把握的。延续了前面的不确定，也接不上末句给出的理由。</span></li></ul>
+    
+    
+  </details>
+    </article><details class="vocabulary" id="vocabulary">
+  <summary>选项词汇复习 · 60 个词与短语</summary>
+  <input type="checkbox" id="show-meanings" checked>
+  <label for="show-meanings">显示中文释义</label>
+  <div class="vocab-group">
+    <a href="#q-41">第 41 题</a>
+    <dl><div>
+      <dt><span>A.</span> <b lang="en">normally</b></dt>
+      <dd class="meaning">通常，平常</dd>
+      </div><div>
+      <dt><span>B.</span> <b lang="en">strangely</b></dt>
+      <dd class="meaning">奇怪地</dd>
+      </div><div>
+      <dt><span>C.</span> <b lang="en">eventually</b></dt>
+      <dd class="meaning">最终</dd>
+      </div><div>
+      <dt><span>D.</span> <b lang="en">seemingly</b></dt>
+      <dd class="meaning">看上去似乎</dd>
+      </div></dl></div><div class="vocab-group">
+    <a href="#q-42">第 42 题</a>
+    <dl><div>
+      <dt><span>A.</span> <b lang="en">wait for</b></dt>
+      <dd class="meaning">等待……到来</dd>
+      <dd class="collocation" lang="en">wait for spring</dd></div><div>
+      <dt><span>B.</span> <b lang="en">recover from</b></dt>
+      <dd class="meaning">从……中恢复过来</dd>
+      <dd class="collocation" lang="en">recover from a cold</dd></div><div>
+      <dt><span>C.</span> <b lang="en">step into</b></dt>
+      <dd class="meaning">跨入，进入</dd>
+      <dd class="collocation" lang="en">step into a new season</dd></div><div>
+      <dt><span>D.</span> <b lang="en">live through</b></dt>
+      <dd class="meaning">熬过，经历……而活下来</dd>
+      <dd class="collocation" lang="en">live through a harsh winter</dd></div></dl></div><div class="vocab-group">
+    <a href="#q-43">第 43 题</a>
+    <dl><div>
+      <dt><span>A.</span> <b lang="en">discourage</b></dt>
+      <dd class="meaning">遏制，阻止</dd>
+      </div><div>
+      <dt><span>B.</span> <b lang="en">observe</b></dt>
+      <dd class="meaning">观察</dd>
+      </div><div>
+      <dt><span>C.</span> <b lang="en">suffer</b></dt>
+      <dd class="meaning">遭受</dd>
+      </div><div>
+      <dt><span>D.</span> <b lang="en">report</b></dt>
+      <dd class="meaning">报告</dd>
+      </div></dl></div><div class="vocab-group">
+    <a href="#q-44">第 44 题</a>
+    <dl><div>
+      <dt><span>A.</span> <b lang="en">smaller</b></dt>
+      <dd class="meaning">更少的</dd>
+      </div><div>
+      <dt><span>B.</span> <b lang="en">greater</b></dt>
+      <dd class="meaning">更多的</dd>
+      </div><div>
+      <dt><span>C.</span> <b lang="en">safer</b></dt>
+      <dd class="meaning">更安全的</dd>
+      </div><div>
+      <dt><span>D.</span> <b lang="en">steadier</b></dt>
+      <dd class="meaning">更稳定的</dd>
+      </div></dl></div><div class="vocab-group">
+    <a href="#q-45">第 45 题</a>
+    <dl><div>
+      <dt><span>A.</span> <b lang="en">young</b></dt>
+      <dd class="meaning">年幼的</dd>
+      </div><div>
+      <dt><span>B.</span> <b lang="en">shy</b></dt>
+      <dd class="meaning">胆怯的</dd>
+      </div><div>
+      <dt><span>C.</span> <b lang="en">dirty</b></dt>
+      <dd class="meaning">脏的</dd>
+      </div><div>
+      <dt><span>D.</span> <b lang="en">thin</b></dt>
+      <dd class="meaning">瘦的</dd>
+      </div></dl></div><div class="vocab-group">
+    <a href="#q-46">第 46 题</a>
+    <dl><div>
+      <dt><span>A.</span> <b lang="en">sharing</b></dt>
+      <dd class="meaning">分享</dd>
+      </div><div>
+      <dt><span>B.</span> <b lang="en">guarding</b></dt>
+      <dd class="meaning">守着，看守</dd>
+      </div><div>
+      <dt><span>C.</span> <b lang="en">cleaning</b></dt>
+      <dd class="meaning">清理</dd>
+      </div><div>
+      <dt><span>D.</span> <b lang="en">enjoying</b></dt>
+      <dd class="meaning">享用</dd>
+      </div></dl></div><div class="vocab-group">
+    <a href="#q-47">第 47 题</a>
+    <dl><div>
+      <dt><span>A.</span> <b lang="en">back</b></dt>
+      <dd class="meaning">回来了</dd>
+      </div><div>
+      <dt><span>B.</span> <b lang="en">silent</b></dt>
+      <dd class="meaning">不出声的</dd>
+      </div><div>
+      <dt><span>C.</span> <b lang="en">gone</b></dt>
+      <dd class="meaning">离开了，不见了</dd>
+      </div><div>
+      <dt><span>D.</span> <b lang="en">cautious</b></dt>
+      <dd class="meaning">谨慎的</dd>
+      </div></dl></div><div class="vocab-group">
+    <a href="#q-48">第 48 题</a>
+    <dl><div>
+      <dt><span>A.</span> <b lang="en">handled</b></dt>
+      <dd class="meaning">处理了</dd>
+      </div><div>
+      <dt><span>B.</span> <b lang="en">saved</b></dt>
+      <dd class="meaning">省去，免去</dd>
+      </div><div>
+      <dt><span>C.</span> <b lang="en">expected</b></dt>
+      <dd class="meaning">预料到</dd>
+      </div><div>
+      <dt><span>D.</span> <b lang="en">created</b></dt>
+      <dd class="meaning">造成，惹出</dd>
+      </div></dl></div><div class="vocab-group">
+    <a href="#q-49">第 49 题</a>
+    <dl><div>
+      <dt><span>A.</span> <b lang="en">ordinary</b></dt>
+      <dd class="meaning">普通的，寻常的</dd>
+      </div><div>
+      <dt><span>B.</span> <b lang="en">local</b></dt>
+      <dd class="meaning">当地的</dd>
+      </div><div>
+      <dt><span>C.</span> <b lang="en">artificial</b></dt>
+      <dd class="meaning">人为设置的</dd>
+      </div><div>
+      <dt><span>D.</span> <b lang="en">traditional</b></dt>
+      <dd class="meaning">传统的，沿袭已久的</dd>
+      </div></dl></div><div class="vocab-group">
+    <a href="#q-50">第 50 题</a>
+    <dl><div>
+      <dt><span>A.</span> <b lang="en">gather</b></dt>
+      <dd class="meaning">采集，收集</dd>
+      </div><div>
+      <dt><span>B.</span> <b lang="en">hide</b></dt>
+      <dd class="meaning">藏起来</dd>
+      </div><div>
+      <dt><span>C.</span> <b lang="en">taste</b></dt>
+      <dd class="meaning">品尝</dd>
+      </div><div>
+      <dt><span>D.</span> <b lang="en">store</b></dt>
+      <dd class="meaning">储存</dd>
+      </div></dl></div><div class="vocab-group">
+    <a href="#q-51">第 51 题</a>
+    <dl><div>
+      <dt><span>A.</span> <b lang="en">advantage</b></dt>
+      <dd class="meaning">优势，有利条件</dd>
+      </div><div>
+      <dt><span>B.</span> <b lang="en">preference</b></dt>
+      <dd class="meaning">偏爱</dd>
+      </div><div>
+      <dt><span>C.</span> <b lang="en">concern</b></dt>
+      <dd class="meaning">担忧，关切</dd>
+      </div><div>
+      <dt><span>D.</span> <b lang="en">conflict</b></dt>
+      <dd class="meaning">冲突</dd>
+      </div></dl></div><div class="vocab-group">
+    <a href="#q-52">第 52 题</a>
+    <dl><div>
+      <dt><span>A.</span> <b lang="en">rest</b></dt>
+      <dd class="meaning">休息；倚靠</dd>
+      <dd class="collocation" lang="en">rest against a wall</dd></div><div>
+      <dt><span>B.</span> <b lang="en">stand</b></dt>
+      <dd class="meaning">抵抗，顶住</dd>
+      <dd class="collocation" lang="en">stand against an invader</dd></div><div>
+      <dt><span>C.</span> <b lang="en">fight</b></dt>
+      <dd class="meaning">搏斗，抗击</dd>
+      <dd class="collocation" lang="en">fight against an enemy</dd></div><div>
+      <dt><span>D.</span> <b lang="en">go</b></dt>
+      <dd class="meaning">对抗，跟……作对</dd>
+      <dd class="collocation" lang="en">go against a rival</dd></div></dl></div><div class="vocab-group">
+    <a href="#q-53">第 53 题</a>
+    <dl><div>
+      <dt><span>A.</span> <b lang="en">feelings</b></dt>
+      <dd class="meaning">感受，情绪</dd>
+      </div><div>
+      <dt><span>B.</span> <b lang="en">dish</b></dt>
+      <dd class="meaning">碟子</dd>
+      </div><div>
+      <dt><span>C.</span> <b lang="en">truth</b></dt>
+      <dd class="meaning">真相</dd>
+      </div><div>
+      <dt><span>D.</span> <b lang="en">flowers</b></dt>
+      <dd class="meaning">花朵</dd>
+      </div></dl></div><div class="vocab-group">
+    <a href="#q-54">第 54 题</a>
+    <dl><div>
+      <dt><span>A.</span> <b lang="en">beauty</b></dt>
+      <dd class="meaning">美，美好</dd>
+      </div><div>
+      <dt><span>B.</span> <b lang="en">balance</b></dt>
+      <dd class="meaning">平衡</dd>
+      </div><div>
+      <dt><span>C.</span> <b lang="en">silence</b></dt>
+      <dd class="meaning">寂静</dd>
+      </div><div>
+      <dt><span>D.</span> <b lang="en">scenery</b></dt>
+      <dd class="meaning">景色，风光</dd>
+      </div></dl></div><div class="vocab-group">
+    <a href="#q-55">第 55 题</a>
+    <dl><div>
+      <dt><span>A.</span> <b lang="en">careful</b></dt>
+      <dd class="meaning">谨慎的</dd>
+      </div><div>
+      <dt><span>B.</span> <b lang="en">grateful</b></dt>
+      <dd class="meaning">心怀感激的</dd>
+      </div><div>
+      <dt><span>C.</span> <b lang="en">hopeful</b></dt>
+      <dd class="meaning">抱有希望的</dd>
+      </div><div>
+      <dt><span>D.</span> <b lang="en">doubtful</b></dt>
+      <dd class="meaning">怀疑的，没把握的</dd>
+      </div></dl></div>
+</details><details class="full-translation">
+  <summary>全文翻译</summary>
+  <p>我是在去年秋天犯下这个错误的。当时，我给附近的鸟儿喂了蜂蜜。我家的银桦平常开花会把它们引来，那时却没开花。我希望临时提供的这些食物能帮澳大利亚的本土鸟类熬过冬天。运气好的话，本土鸟还能阻止八哥入侵。</p><p>起初，这办法奏效了。来访的垂蜜鸟越来越多。其中有一只，我们给它取名叫沃利。它毫不客气地赶走了八哥。它刚来时瘦瘦的，羽色暗淡，我看着它渐渐长得又肥又壮。</p><p>可后来，沃利开始像个国王似的，守着那碟蜂蜜，哪只同类想来尝一口，它就攻击哪只。澳洲钟鹊和屠夫鸟是我们这一带歌声最甜美的歌手，如今却都不见了。我解决了一个麻烦，却又惹出了另一个。</p><p>我人为地给沃利提供了充足的食物，害得它不再像原先那样需要节省体力。要采集分散在数百朵花里的花蜜，得费很大的力气。沃利正利用这个新的生态环境，扩大自己相对于其他同类的优势。现在八哥又回到了后院，沃利只得独自跟它们搏斗。</p><p>我把碟子藏了起来，希望沃利能恢复原先在野外生活的习性。我这样做能否让大自然恢复原有的平衡，现在下结论还为时过早。但我仍抱有希望。因为在大自然里，新的季节总会到来。</p>
+</details>
+  </main>
+
+  <a class="float" href="#answers" hidden>↑ 题号表</a>
+  <script>
+    (function () {
+      const sections = document.querySelectorAll('.exam-section');
+      const tabs = document.querySelectorAll('.section-tab');
+      const bar = document.querySelector('.topbar');
+      const back = document.querySelector('.float');
+      const toggle = document.getElementById('show-all');
+      const solutions = [...document.querySelectorAll('.solution')];
+      function showAll(open) {
+        document.body.classList.toggle('show-all', open);
+        toggle.setAttribute('aria-pressed', String(open));
+        toggle.textContent = open ? '收起全部答案' : '展开全部答案';
+        solutions.forEach(item => item.open = open);
+      }
+      toggle.addEventListener('click', () => showAll(!document.body.classList.contains('show-all')));
+      let printState;
+      window.addEventListener('beforeprint', () => {
+        if (printState) return;
+        const details = [...document.querySelectorAll('details')];
+        printState = [document.body.classList.contains('show-all'), details.map(item => [item, item.open])];
+        details.forEach(item => item.open = true);
+        showAll(true);
+      });
+      window.addEventListener('afterprint', () => {
+        if (!printState) return;
+        showAll(printState[0]);
+        printState[1].forEach(([item, open]) => item.open = open);
+        printState = null;
+      });
+      function setSectionFilter(key) {
+        tabs.forEach(tab => {
+          const active = tab.dataset.target === key;
+          tab.classList.toggle('is-active', active);
+          tab.setAttribute('aria-pressed', String(active));
+        });
+        sections.forEach(section => {
+          const show = key === 'all' || section.dataset.section === key || section.dataset.kind === key;
+          section.classList.toggle('is-hidden', !show);
+        });
+      }
+      function updateOffset() {
+        document.documentElement.style.setProperty('--offset', (bar.offsetHeight + 8) + 'px');
+      }
+      function updateBack() { back.hidden = window.scrollY < 220; }
+      updateOffset();
+      new ResizeObserver(updateOffset).observe(bar);
+      updateBack();
+      window.addEventListener('scroll', updateBack, { passive: true });
+      function reveal(hash) {
+        const target = document.getElementById(hash.slice(1));
+        if (!target) return;
+        if (target.closest('.exam-section.is-hidden')) setSectionFilter('all');
+        if (target.id === 'answers') return window.scrollTo(0, 0);
+        target.classList.remove('flash');
+        void target.offsetWidth;
+        target.classList.add('flash');
+        target.scrollIntoView({ block: 'start' });
+      }
+      setSectionFilter('all');
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          setSectionFilter(tab.dataset.target);
+          window.scrollTo(0, 0);
+        });
+      });
+      document.addEventListener('click', event => {
+        const link = event.target.closest('a[href^="#"]');
+        if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+        reveal(link.hash);
+      });
+      window.addEventListener('hashchange', () => reveal(location.hash));
+      if (location.hash) reveal(location.hash);
+    })();
+  </script>
+</body>
+</html>
